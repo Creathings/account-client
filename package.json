@@ -1,6 +1,6 @@
 {
   "name": "@creathings/account-client",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Client library for the SSO server: OpenID Connect login (PKCE), token verification, roles, and UMA 2.0 for apps and resource servers.",
   "type": "module",
   "license": "MIT",
